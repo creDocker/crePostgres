@@ -1,4 +1,4 @@
-creBuild 	 2026.11
+creBuild 	 2026.12
  creUbuntu 	 26.04.1 LTS
   UbuntuName 	 resolute
   OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)
@@ -8,7 +8,7 @@ creBuild 	 2026.11
    uv 	 
    uv2 	 
    numpy 	 2.5.5
-   pandas 	 3.1.1
+   pandas 	 3.1.2
    Flask 	 Flask 3.1.3
  crePostgres 	 postgres (PostgreSQL) 18.6 (Ubuntu 18.6-0ubuntu0.26.04.1)
   psql 	 psql (PostgreSQL) 18.6 (Ubuntu 18.6-0ubuntu0.26.04.1)
